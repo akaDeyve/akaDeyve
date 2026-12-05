@@ -1,8 +1,8 @@
 # Hey, I'm Dave 👋
 
-I'm a frontend driven developer with 2 years of professional experience, mostly looking after Drupal themes for sites that together bring in over 100k organic visitors a month. Day to day that means theming with Twig, SCSS and JavaScript, writing the occasional custom module or form in PHP, and taking sites through their major upgrades from Drupal 9 to 10 and on to 11.
+I'm a frontend driven developer with 2 years of work experience, mostly looking after Drupal themes for sites that together bring in over 100k organic visitors a month. Day to day that means theming with Twig, SCSS and JavaScript, writing the occasional custom module or form in PHP, and taking sites through their major upgrades from Drupal 9 to 10 and on to 11.
 
-Outside of work I usually reach most often for Javascript. I also like making my own work easier and more effective, so when a tool I need doesn't exist, I build it myself and sometimes I may decide to keep maintaining them and publish them properly.
+Outside of work I usually reach most often for TypeScript. I also like making my own work easier and more effective, so when a tool I need doesn't exist, I build it myself and sometimes I may decide to keep maintaining them and publish them properly.
 
 ## Tech Stack
 
@@ -15,9 +15,6 @@ Outside of work I usually reach most often for Javascript. I also like making my
 ![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css&logoColor=white)
 ![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-
-*Experience with*
-
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 
 ### Backend & Databases
@@ -39,11 +36,14 @@ Outside of work I usually reach most often for Javascript. I also like making my
 ![Drupal](https://img.shields.io/badge/Drupal-0678BE?style=flat&logo=drupal&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white)
+
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
 
 *Experience with*
 
 ![Kirby](https://img.shields.io/badge/Kirby-FFFFFF?style=flat&logo=kirby&logoColor=black)
+
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
 ## Projects
 
