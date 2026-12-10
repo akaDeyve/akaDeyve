@@ -39,8 +39,14 @@ Outside of work for my Own Projects i reach for TypeScript projects and finding 
 
 ## Projects
 
-- **[DOM Picker für LLM](https://github.com/akaDeyve/firefox-dom-picker)** Pick an element in Firefox and paste its context into your LLM.
-- **[Lightfox](https://github.com/akaDeyve/light-fox)** Lighthouse-style audits (Performance, Accessibility, Best Practices), native to Firefox.
+**The -fox family:** small Firefox extensions for web developers
+
+- **[Lightfox](https://github.com/akaDeyve/lightfox)** Lighthouse-style audits (Performance, Accessibility, Best Practices), native to Firefox.
+- **[Pickfox](https://github.com/akaDeyve/pickfox)** Pick an element in Firefox and paste its HTML/CSS context into your LLM.
+- **[Loremfox](https://github.com/akaDeyve/loremfox)** Lorem ipsum and test data for any form field, one right-click away.
+
+**Other projects**
+
 - **Drupal demo site** Coming soon
 
 ## Fun fact
