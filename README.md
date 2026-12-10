@@ -36,13 +36,7 @@ Outside of work I usually reach most often for TypeScript. I also like making my
 ![Drupal](https://img.shields.io/badge/Drupal-0678BE?style=flat&logo=drupal&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
 ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
-
-*Experience with*
-
-![Kirby](https://img.shields.io/badge/Kirby-FFFFFF?style=flat&logo=kirby&logoColor=black)
-
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
 ## Projects
@@ -55,7 +49,6 @@ Outside of work I usually reach most often for TypeScript. I also like making my
 ### Coming soon
 
 - Drupal Demosite
-- KirbyCMS Demosite
 
 ## Currently
 
