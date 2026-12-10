@@ -1,60 +1,47 @@
-# Hey, I'm Dave 👋
+# Hey, I'm Dave
 
-I'm a frontend driven developer with 2 years of work experience, mostly looking after Drupal themes for sites that together bring in over 100k organic visitors a month. Day to day that means theming with Twig, SCSS and JavaScript, writing the occasional custom module or form in PHP, and taking sites through their major upgrades from Drupal 9 to 10 and on to 11.
+I'm a fresh software developer with **2 years of professional experience**, most of it focused on the frontend, tho I'm comfortable on the backend too.
 
-Outside of work I usually reach most often for TypeScript. I also like making my own work easier and more effective, so when a tool I need doesn't exist, I build it myself and sometimes I may decide to keep maintaining them and publish them properly.
+Day to day I work on **Drupal sites which bring combined in over 100k organic monthly visitors**.
+
+- Maintaining themes with Twig, SCSS &  JavaScript
+- Upgrading Drupal sites through major versions from 9 --> 10 --> 11 and 12 soon
+- Writing custom modules and forms in PHP
+
+
+Outside of work for my Own Projects i reach for TypeScript projects and finding always something to do on my small homelab, or make small tools which make my life & work easier which i may post here on my GitHub and start maintaining them.
 
 ## Tech Stack
 
-### Frontend
+**Frontend**
 
-*Main Stack*
+![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white)
+![Twig](https://img.shields.io/badge/Twig-3D6A06?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDkgMjQ5Ij48ZyBmaWxsPSIjZmZmIj48cGF0aCBkPSJNMTExLjk3NCAyMDQuMzQxaDIyLjc1Yy0xLjM4OS0yOS41NjItOS45OTItMTIzLjg3NS0yNC41LTE4Mi41IDIuNjI1IDQwLjI1IDUuNSAxNzQgMS43NSAxODIuNXoiLz48cGF0aCBkPSJNMTExLjM0OSAyMjEuNTkxbDE0LjM3NS42MjVjLjM0NC0yNy44OTEtOS43NS03Ni4xMjUtMzcuMjUtOTQuODc1IDE0IDE3LjM3NSAyNC4xMjUgMzguNjI1IDIyLjg3NSA5NC4yNXoiLz48cGF0aCBkPSJNMTM4LjY2MiAyMjIuNTI4Yy40NDYgMi4wMDEtMTQuMzc1IDMuNDM4LTE0Ljg3NSAzcy0xMC43NS02OC44NzUgMzcuNDM4LTYyYy0yNi4xMjYgMS4xMjUtMjguMTI1IDM2LjkzOC0yMi41NjMgNTl6Ii8+PC9nPjxjaXJjbGUgZmlsbD0iIzNENkEwNiIgY3g9IjExOC43NDUiIGN5PSIxOTAuMDQ0IiByPSIzLjc5NyIvPjxjaXJjbGUgZmlsbD0iIzNENkEwNiIgY3g9IjEyOC4yNzYiIGN5PSIxOTAuMDQ0IiByPSIzLjc5NyIvPjwvc3ZnPgo=)
+![Sass](https://img.shields.io/badge/Sass-CC6699?style=for-the-badge&logo=sass&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![Twig](https://img.shields.io/badge/Twig-3D6A06?style=flat&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNDkgMjQ5Ij48ZyBmaWxsPSIjZmZmIj48cGF0aCBkPSJNMTExLjk3NCAyMDQuMzQxaDIyLjc1Yy0xLjM4OS0yOS41NjItOS45OTItMTIzLjg3NS0yNC41LTE4Mi41IDIuNjI1IDQwLjI1IDUuNSAxNzQgMS43NSAxODIuNXoiLz48cGF0aCBkPSJNMTExLjM0OSAyMjEuNTkxbDE0LjM3NS42MjVjLjM0NC0yNy44OTEtOS43NS03Ni4xMjUtMzcuMjUtOTQuODc1IDE0IDE3LjM3NSAyNC4xMjUgMzguNjI1IDIyLjg3NSA5NC4yNXoiLz48cGF0aCBkPSJNMTM4LjY2MiAyMjIuNTI4Yy40NDYgMi4wMDEtMTQuMzc1IDMuNDM4LTE0Ljg3NSAzcy0xMC43NS02OC44NzUgMzcuNDM4LTYyYy0yNi4xMjYgMS4xMjUtMjguMTI1IDM2LjkzOC0yMi41NjMgNTl6Ii8+PC9nPjxjaXJjbGUgZmlsbD0iIzNENkEwNiIgY3g9IjExOC43NDUiIGN5PSIxOTAuMDQ0IiByPSIzLjc5NyIvPjxjaXJjbGUgZmlsbD0iIzNENkEwNiIgY3g9IjEyOC4yNzYiIGN5PSIxOTAuMDQ0IiByPSIzLjc5NyIvPjwvc3ZnPgo=)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css&logoColor=white)
-![Sass](https://img.shields.io/badge/Sass-CC6699?style=flat&logo=sass&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+**Backend**
 
-### Backend & Databases
+![Drupal](https://img.shields.io/badge/Drupal-0678BE?style=for-the-badge&logo=drupal&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 
-*Main Stack*
+**Tooling**
 
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=flat&logo=mariadb&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white)
 
-*Experience with*
-
-![Nodejs](https://img.shields.io/badge/Node.js-339933?style=flat&logo=node.js&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat&logo=sqlite&logoColor=white)
-
-### Tools & Environment
-
-*Main Stack*
-
-![Drupal](https://img.shields.io/badge/Drupal-0678BE?style=flat&logo=drupal&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat&logo=figma&logoColor=white)
 
 ## Projects
 
-### Firefox Extensions
-
-- **[DOM Picker für LLM](https://github.com/akaDeyve/firefox-dom-picker)**: Pick an element in Firefox and paste its context into your LLM.
-- **[Lightfox](https://github.com/akaDeyve/light-fox)**: Lighthouse-style audits (Performance, Accessibility, Best Practices), native to Firefox.
-
-### Coming soon
-
-- Drupal Demosite
-
-## Currently
-
-- Improving my current stack skills
+- **[DOM Picker für LLM](https://github.com/akaDeyve/firefox-dom-picker)** Pick an element in Firefox and paste its context into your LLM.
+- **[Lightfox](https://github.com/akaDeyve/light-fox)** Lighthouse-style audits (Performance, Accessibility, Best Practices), native to Firefox.
+- **Drupal demo site** Coming soon
 
 ## Fun fact
-
-- Cat person 🐱
-- Has a small Homelab 🔌
+- Cat person
